@@ -1,26 +1,26 @@
 body {
     font-family: Helvetica, Arial, sans-serif;
-    background-color: rgb(159, 3, 3);
+    background-color: rgb(96, 160, 161);
 }
 
 h1 {
     text-align: center;
     font-size: 60px;
-    color: whitesmoke;
+    color: rgb(226, 253, 255);
 }
 
 form {
     display: flex;
     flex-direction: column;
     width: 50%;
-    background-color: whitesmoke;
+    background-color: rgb(206, 234, 241);
     margin-left: auto;
     margin-right: auto;
     padding: 20px;
 }
 
 button {
-    background-color: orange;
+    background-color: rgb(51, 116, 108);
     border: none;
     color: white;
     height: 40px;
